@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/styles.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<header class="header">
+			<!-- Верхняя часть -->
+			<div class="header__top">
+				<div class="container">
+					<div class="header__logo">
+						<a href="#" class="header__logo-link">
+							<img
+								src="images/logo.png"
+								alt="Логотип"
+								class="header__logo-img"
+							/>
+						</a>
+					</div>
+					<div class="header__actions">
+						<button class="header__search-btn">
+							<img
+								src="images/search-icon.png"
+								alt="Поиск"
+								class="header__search-icon"
+							/>
+						</button>
+						<div class="header__search-form">
+							<input
+								type="text"
+								class="header__search-input"
+								placeholder="Search"
+							/>
+						</div>
+						<a href="#" class="header__cart">
+							<img
+								src="images/cart-icon.png"
+								alt="Корзина"
+								class="header__cart-icon"
+							/>
+						</a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Нижняя часть -->
+			<div class="header__bottom">
+				<div class="container">
+					<nav class="header__nav">
+						<ul class="header__nav-list">
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">TRAVEL BAGS</a>
+							</li>
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">ACCESSORIES</a>
+							</li>
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">BOOKS</a>
+							</li>
+							<li class="header__nav-item">
+								<a href="#" class="header__nav-link">MAPS</a>
+							</li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+		</header>
+		<!-- 
+		<section class="main">
+			<div class="main__background">
+				<img
+					src="images/header-bg.png"
+					alt="Фон"
+					class="main__background-img"
+				/>
+			</div>
+			<div class="container">
+				<div class="main__content">
+					<h1 class="main__title">FIND EVERYTHING YOU NEED</h1>
+					<p class="main__subtitle">FOR A TRIP</p>
+					<img
+						src="images/main-image.png"
+						alt="Изображение"
+						class="main__image"
+					/>
+				</div>
+			</div>
+		</section> -->
+		<section class="custom-section">
+			<!-- Фоновая картинка -->
+			<div class="background-image"></div>
+
+			<!-- Центральный текст -->
+			<div class="center-content">
+				<h1 class="main__title">FIND EVERYTHING YOU NEED</h1>
+				<p class="main__subtitle">FOR A TRIP</p>
+			</div>
+
+			<!-- Картинки слева и справа -->
+			<div class="side-images">
+				<img src="images/Layer_1.png" alt="Left Image" class="left-image" />
+				<img src="images/Layer_2.png" alt="Right Image" class="right-image" />
+			</div>
+
+			<!-- Картинка в нижнем правом углу -->
+			<div class="bottom-right-image">
+				<img src="images/main-image.png" alt="Bottom Right Image" />
+			</div>
+		</section>
+
+		<div class="container">
+			<section class="layout">
+				<div class="layout__left">
+					<h1 class="layout__title">Best Travel</h1>
+					<h2 class="layout__subtitle">ACCESSORIES</h2>
+					<p class="layout__description">
+						Lorem Ipsum is simply dummy text of the printing and typesetting
+						industry. Lorem Ipsum has been the industry's standard
+					</p>
+					<button class="layout__button">VIEW ALL</button>
+				</div>
+				<div class="layout__right"></div>
+			</section>
+		</div>
+
+		<section class="products">
+			<h2 class="products__title">NEW ARRIVALS</h2>
+			<p class="products__description">
+				It is a long established fact that a reader will be distracted by the
+				readable content of a page when looking at its layout.
+			</p>
+			<div class="products__filters">
+				<button class="products__filter-button">Popular</button>
+				<button class="products__filter-button">Best Seller</button>
+			</div>
+			<div class="products__grid">
+				<!-- Товар 1 -->
+				<div class="products__item">
+					<img
+						class="products__item-image"
+						src="./images/Product_1.png"
+						alt="Product 1"
+					/>
+					<p class="products__item-title">
+						American Tourister Crete Polyester 680 mm Black Softsided Check-in
+						Luggage
+					</p>
+					<div class="products__item-footer">
+						<span class="products__item-price">$99.99</span>
+						<button class="products__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+				<!-- Товар 2 -->
+				<div class="products__item">
+					<img
+						class="products__item-image"
+						src="./images/Product_2.png"
+						alt="Product 2"
+					/>
+					<p class="products__item-title">
+						Nasher Miles Manarola Soft-Sided Luggage Set of
+						1Trolley/Travel/Tourist Bags (20, 24 & 28 Inch)
+					</p>
+					<div class="products__item-footer">
+						<span class="products__item-price">$99.99</span>
+						<button class="products__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+				<!-- Товар 3 -->
+				<div class="products__item">
+					<img
+						class="products__item-image"
+						src="./images/Product_3.png"
+						alt="Product 3"
+					/>
+					<p class="products__item-title">
+						Nasher Miles Santorini PP Hard-Sided Luggage Set Of 1
+						Trolley/Travel/Tourist Bags (55, 65 &
+					</p>
+					<div class="products__item-footer">
+						<span class="products__item-price">$99.99</span>
+						<button class="products__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+				<!-- Товар 4 -->
+				<div class="products__item">
+					<img
+						class="products__item-image"
+						src="./images/Product_4.png"
+						alt="Product 4"
+					/>
+					<p class="products__item-title">
+						Nasher Miles Santorini PP Hard-Sided Check-In Luggage Bag 28.9 Inch
+						| 73.5 CM
+					</p>
+					<div class="products__item-footer">
+						<span class="products__item-price">$99.99</span>
+						<button class="products__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+				<!-- Товар 5 -->
+				<div class="products__item">
+					<img
+						class="products__item-image"
+						src="./images/Product_5.png"
+						alt="Product 5"
+					/>
+					<p class="products__item-title">
+						American Tourister X-Bags Casual 2 Fabric 65 cm Magenta Gym Bag
+						(X-Bags Casual
+					</p>
+					<div class="products__item-footer">
+						<span class="products__item-price">$99.99</span>
+						<button class="products__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+				<!-- Товар 6 -->
+				<div class="products__item">
+					<img
+						class="products__item-image"
+						src="./images/Product_6.png"
+						alt="Product 6"
+					/>
+					<p class="products__item-title">
+						American Tourister X-Bags Casual 2 Fabric 65 cm Magenta Gym Bag
+						(X-Bags Casual
+					</p>
+					<div class="products__item-footer">
+						<span class="products__item-price">$99.99</span>
+						<button class="products__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="featured">
+			<h2 class="featured__title">OUR CAMPS</h2>
+			<p class="featured__description">
+				It is a long established fact that a reader will be distracted by the
+				readable content of a page when looking at its layout.
+			</p>
+			<div class="featured__filters">
+				<button class="featured__filter-button">Popular</button>
+				<button class="featured__filter-button">Best Seller</button>
+			</div>
+			<div class="featured__grid">
+				<!-- Товар 1 -->
+				<div class="featured__item">
+					<img
+						class="featured__item-image"
+						src="./images/Featured_Product_1.png"
+						alt="Featured Product 1"
+					/>
+					<p class="featured__item-title">
+						Diswa Quick Setup 4-Person All Season... Standard Tent Quality For 4
+						persons.
+					</p>
+					<div class="featured__item-footer">
+						<span class="featured__item-price">$99.99</span>
+						<button class="featured__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+				<!-- Товар 2 -->
+				<div class="featured__item">
+					<img
+						class="featured__item-image"
+						src="./images/Featured_Product_2.png"
+						alt="Featured Product 2"
+					/>
+					<p class="featured__item-title">
+						Dealcrox New 2 Person Tent For Camping Waterproof Outdoor Tent/Tent
+						House
+					</p>
+					<div class="featured__item-footer">
+						<span class="featured__item-price">$99.99</span>
+						<button class="featured__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+				<!-- Товар 3 -->
+				<div class="featured__item">
+					<img
+						class="featured__item-image"
+						src="./images/Featured_Product_3.png"
+						alt="Featured Product 3"
+					/>
+					<p class="featured__item-title">
+						Ozoy Picnic Camping Portable Waterproof Tent For 6 Person/ Camping
+						Dome Tents
+					</p>
+					<div class="featured__item-footer">
+						<span class="featured__item-price">$99.99</span>
+						<button class="featured__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+			</div>
+			<button class="featured__see-more">SEE MORE</button>
+		</section>
+
+		<section class="featured">
+			<h2 class="featured__title">CAMERAS & TRIPOD</h2>
+			<p class="featured__description">
+				It is a long established fact that a reader will be distracted by the
+				readable content of a page when looking at its layout.
+			</p>
+			<div class="featured__filters">
+				<button class="featured__filter-button">Popular</button>
+				<button class="featured__filter-button">Best Seller</button>
+			</div>
+			<div class="featured__grid">
+				<!-- Товар 1 -->
+				<div class="featured__item">
+					<img
+						class="featured__item-image cover"
+						src="./images/Featured_Product_4.png"
+						alt="Featured Product 1"
+					/>
+					<p class="featured__item-title">
+						Basics 60-Inch Lightweight Tripod with Bag (Black)
+					</p>
+					<div class="featured__item-footer">
+						<span class="featured__item-price">$99.99</span>
+						<button class="featured__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+				<!-- Товар 2 -->
+				<div class="featured__item">
+					<img
+						class="featured__item-image cover"
+						src="./images/Featured_Product_5.png"
+						alt="Featured Product 2"
+					/>
+					<p class="featured__item-title">
+						Photron Tripod Stedy 450 with 4.5 Feet Pan Head + Extra Quick
+						Release Plate + Foam Grip + Carry Case
+					</p>
+					<div class="featured__item-footer">
+						<span class="featured__item-price">$99.99</span>
+						<button class="featured__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+				<!-- Товар 3 -->
+				<div class="featured__item">
+					<img
+						class="featured__item-image cover"
+						src="./images/Featured_Product_6.png"
+						alt="Featured Product 3"
+					/>
+					<p class="featured__item-title">
+						SONY G7 Mirrorless Camera with LUMIX G VARIO 14-42mm f/3.5-5.6 II
+						ASPH./MEGA O.I.S. Lens - Black
+					</p>
+					<div class="featured__item-footer">
+						<span class="featured__item-price">$99.99</span>
+						<button class="featured__item-cart">
+							<img src="./images/cart.png" alt="" />
+						</button>
+					</div>
+				</div>
+			</div>
+			<button class="featured__see-more">SEE MORE</button>
+		</section>
+
+		<section class="newsletter">
+			<div class="newsletter_fon">
+				<div class="newsletter__left">
+					<h1 class="newsletter__title">Sign up for the</h1>
+					<h2 class="newsletter__subtitle">VELTRY NEWSLETTER</h2>
+					<p class="newsletter__description">
+						But I must explain to you how all this mistaken idea of denouncing
+						pleasure and praising pain was born and I will give you a complete
+						account of the system, and expound the actual teachings of the great
+						explorer of the truth, the master-builder of human happiness.
+					</p>
+					<div class="newsletter__buttons">
+						<input
+							class="newsletter__input"
+							type="email"
+							placeholder="Enter you E-email"
+						/>
+						<button class="newsletter__join">JOIN NOW</button>
+					</div>
+				</div>
+				<div class="newsletter__right"></div>
+			</div>
+		</section>
+
+		<!-- Подвал -->
+		<footer class="footer">
+			<!-- Верхний подвал -->
+			<div class="footer__top">
+				<div class="footer__section">
+					<h3 class="footer__section-title">Shop Now</h3>
+					<ul class="footer__list">
+						<li class="footer__list-item">Cameras</li>
+						<li class="footer__list-item">Lenses</li>
+						<li class="footer__list-item">Camps</li>
+						<li class="footer__list-item">Bags</li>
+						<li class="footer__list-item">Collections</li>
+						<li class="footer__list-item">Gifts</li>
+						<li class="footer__list-item">Offers</li>
+					</ul>
+				</div>
+				<div class="footer__section">
+					<h3 class="footer__section-title">About Veltry</h3>
+					<ul class="footer__list">
+						<li class="footer__list-item">About Us</li>
+						<li class="footer__list-item">Veltry Core Values</li>
+						<li class="footer__list-item">Affiliate Program</li>
+						<li class="footer__list-item">Work With Us</li>
+						<li class="footer__list-item">In The Media</li>
+					</ul>
+				</div>
+				<div class="footer__section">
+					<h3 class="footer__section-title">Help</h3>
+					<ul class="footer__list">
+						<li class="footer__list-item">Payment Options</li>
+						<li class="footer__list-item">Bulk Orders</li>
+						<li class="footer__list-item">International Orders</li>
+						<li class="footer__list-item">Contact Us</li>
+						<li class="footer__list-item">Copyrights</li>
+						<li class="footer__list-item">Site Map</li>
+					</ul>
+				</div>
+			</div>
+
+			<!-- Нижний подвал -->
+			<div class="footer__bottom">
+				<div class="footer__socials">
+					<a href="#" class="footer__social-link">
+						<img src="./images/facebook-logo copy.png" alt="">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./images/instagram.png" alt="">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./images/twitter-logo.png" alt="">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./images/social-google-plus-square-button.png" alt="">
+					</a>
+					<a href="#" class="footer__social-link">
+						<img src="./images/linkedin-logo.png" alt="">
+					</a>
+				</div>
+			</div>
+		</footer>
+
+		<script src="js/main.js"></script>
+	</body>
+</html>
